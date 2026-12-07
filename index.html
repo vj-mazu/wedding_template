@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Mulish:wght@300;400;600&family=Pinyon+Script&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="premium.css">
+</head>
+<body>
+
+  <!-- opening gates -->
+  <div id="gate">
+    <div class="leaf left"><div class="inlay"><div data-art="mandala"></div></div></div>
+    <div class="leaf right"><div class="inlay"><div data-art="mandala"></div></div></div>
+    <button id="open" type="button">
+      <span class="eyebrow">You are invited</span>
+      <span class="seal" id="monogram"></span>
+      <span class="eyebrow">Tap to open</span>
+    </button>
+  </div>
+
+  <!-- 1 + 2: temple intro, then scroll into the aisle -->
+  <section id="journey">
+    <div class="stage">
+      <div class="scene" id="hero">
+        <div class="art" data-art="sky" data-img="hero-sky"></div>
+        <div class="toran left" data-art="toran"></div>
+        <div class="toran right" data-art="toran"></div>
+        <div class="temple" data-art="temple" data-img="temple" data-fit="contain"></div>
+        <div class="halo" data-art="mandala"></div>
+        <h1 class="names">
+          <small>Together with their families</small>
+          <span data-text="groom"></span>
+          <em>weds</em>
+          <span data-text="bride"></span>
+        </h1>
+        <p class="hint">Scroll down</p>
+      </div>
+      <div class="scene" id="aisle">
+        <div class="art" data-art="aisle" data-img="aisle"></div>
+        <div class="walkers" data-art="walkers" data-img="walkers" data-fit="contain"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3: invitation card -->
+  <section id="invite">
+    <div class="arch-card reveal">
+      <div class="shape" data-art="arch"></div>
+      <div class="ganesh" data-art="ganesh" data-img="ganesh" data-fit="contain"></div>
+      <p class="shloka">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
+      <h3 data-text="parents"></h3>
+      <p class="muted" data-text="inviteLine"></p>
+      <h2 class="big"><span data-text="groom"></span><em>and</em><span data-text="bride"></span></h2>
+      <p class="eyebrow">Save the date</p>
+      <p class="date" data-text="dateText"></p>
+    </div>
+    <div class="band" data-art="domes" data-img="domes"></div>
+  </section>
+
+  <!-- 4: peacock garden -->
+  <section class="interlude">
+    <div class="art parallax" data-art="peacocks" data-img="peacocks"></div>
+  </section>
+
+  <!-- 5: timeline -->
+  <section id="timeline">
+    <h2 class="reveal">Wedding Celebration Timeline</h2>
+    <p class="muted reveal">Mark your calendars. We can't wait to celebrate.</p>
+    <div class="events" id="events"></div>
+    <div class="lotus" data-art="lotus"></div>
+  </section>
+
+  <!-- 6: meet the couple -->
+  <section id="meet">
+    <div class="mandap" data-art="mandap" data-img="mandap"></div>
+    <h2 class="reveal">Meet the<br><span>BRIDE &amp; GROOM</span></h2>
+    <div class="lotus reveal" data-art="lotus"></div>
+    <p class="story reveal" data-text="coupleStory"></p>
+  </section>
+
+  <!-- 7: photos -->
+  <section id="gallery">
+    <div class="orbit reveal" id="orbit"><h2>Almost time<br>to celebrate</h2></div>
+    <div class="photo reveal" data-art="couple" data-img="couple"></div>
+  </section>
+
+  <!-- 8: venue + RSVP -->
+  <section id="venue">
+    <div class="panel">
+      <h2 class="reveal">Looking forward to see you</h2>
+      <div class="venue-grid reveal">
+        <div class="map">
+          <iframe id="map" title="Venue map" loading="lazy"></iframe>
+          <a id="open-map" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+        </div>
+        <div>
+          <div class="venue-card"><b id="venue-name"></b><span id="venue-address"></span></div>
+          <div class="tabs" id="tabs" role="tablist"></div>
+        </div>
+      </div>
+      <form class="rsvp reveal" id="rsvp">
+        <label for="guest">Please confirm your presence</label>
+        <input id="guest" placeholder="Your name" required>
+        <select id="count" aria-label="Number of guests">
+          <option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4+ guests</option>
+        </select>
+        <button type="submit">Confirm on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 9: things to know -->
+  <section id="know">
+    <h2 class="reveal">Things to know</h2>
+    <p class="muted reveal">A few thoughtful details to help you enjoy every moment of the celebrations.</p>
+    <div class="know-grid" id="know-grid"></div>
+  </section>
+
+  <!-- 10 + 11: countdown and elephant lake -->
+  <section id="countdown">
+    <div class="vine left" data-art="vine"></div>
+    <div class="vine right" data-art="vine"></div>
+    <h2 class="reveal">The countdown begins</h2>
+    <p class="muted reveal">Our families are excited that you are able to join us in celebrating what we hope will be one of the happiest days of our lives.</p>
+    <div class="timer reveal">
+      <div><b id="d">00</b><span>DAYS</span></div>
+      <div><b id="h">00</b><span>HOURS</span></div>
+      <div><b id="m">00</b><span>MINUTES</span></div>
+      <div><b id="s">00</b><span>SECONDS</span></div>
+    </div>
+    <div class="lake" data-art="lake" data-img="elephant"></div>
+  </section>
+
+  <button id="music" hidden aria-label="Play or pause music">♪</button>
+  <div id="petals" aria-hidden="true"></div>
+
+  <script src="config.js"></script>
+  <script src="art.js"></script>
+  <script src="script.js"></script>
+  <script src="premium.js"></script>
+</body>
+</html>
